@@ -7,6 +7,8 @@ Project details:
 - Backend/Database: Supabase (with localStorage demo fallback)
 - Charts: Recharts
 - Icons: Lucide React
+
+- 
 Demo Link:https://ai-powered-task-mana-vize.bolt.host/
 Include the following sections:
 
