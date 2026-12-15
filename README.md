@@ -5,7 +5,7 @@
 Personal Task Assistance is a smart and user-friendly web application designed to help users organize their daily tasks, manage schedules, track productivity, and monitor their progress in one place.
 
 The application provides a centralized dashboard, task management features, calendar scheduling, and an AI assistant to make everyday task organization easier and more efficient.
-DEMO LINK:https://bolt.new/p/73689767
+DEMO LINK:https://ai-powered-task-mana-vize.bolt.host
 ---
 
 ## 🚀 Features
